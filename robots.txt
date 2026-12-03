@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://figurinhaswhatsapp.agenciamaiscriativa.com.br/sitemap.xml
