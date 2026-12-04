@@ -10,5 +10,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/figurinhas-para-buffet-de-festas",
+      "destination": "/figurinhas-para-salao-de-festas/",
+      "permanent": true
+    },
+    {
+      "source": "/figurinhas-para-buffet-de-festas/",
+      "destination": "/figurinhas-para-salao-de-festas/",
+      "permanent": true
+    }
   ]
 }
